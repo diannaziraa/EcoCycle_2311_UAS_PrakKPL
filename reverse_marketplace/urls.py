@@ -10,6 +10,7 @@ urlpatterns = [
     path('', include('apps.core.urls', namespace='core')),
     path('accounts/', include('apps.accounts.urls', namespace='accounts')),
     path('waste/', include('apps.waste.urls', namespace='waste')),
+    path('api/', include('apps.waste.api_urls')),
     path('partners/', include('apps.partners.urls', namespace='partners')),
     path('articles/', include('apps.articles.urls', namespace='articles')),
     path('dashboard/', include('apps.dashboard.urls', namespace='dashboard')),

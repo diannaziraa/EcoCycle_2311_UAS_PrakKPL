@@ -19,6 +19,7 @@ INSTALLED_APPS = [
     'apps.partners',
     'apps.articles',
     'apps.dashboard',
+    'rest_framework',
 ]
 
 MIDDLEWARE = [
